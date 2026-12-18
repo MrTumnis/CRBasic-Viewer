@@ -1,0 +1,6 @@
+{
+  "name": "CRBasic Viewer",
+  "description": "Offline-first Campbell Scientific CRBasic script inspector with syntax highlighting, code folding, outline navigation, and tap-to-inspect parameter definitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
